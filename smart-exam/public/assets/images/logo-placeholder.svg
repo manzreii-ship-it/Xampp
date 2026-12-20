@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <rect width="120" height="120" rx="20" fill="#0F2D6B"/>
+  <path d="M60 14L100 30V58C100 84 82.8 102.8 60 110C37.2 102.8 20 84 20 58V30L60 14Z" fill="#1E40AF" stroke="#FACC15" stroke-width="4"/>
+  <text x="60" y="61" text-anchor="middle" fill="#FACC15" font-family="sans-serif" font-weight="800" font-size="22">SP1</text>
+  <text x="60" y="79" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-weight="700" font-size="8.5">PATRIOT 1</text>
+</svg>
